@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "firstName": "karthik",
+      "lastName": "123",
+      "userName": "karthik123",
+      "password": "123456",
+      "id": "Jy0q8AyfKDw"
+    },
+    {
+      "firstName": "karthik",
+      "lastName": "reddy",
+      "userName": "karthikreddy",
+      "password": "123456",
+      "id": "5Zv1PYvOQ_A"
+    },
+    {
+      "firstName": "karthik",
+      "lastName": "r",
+      "userName": "karthikr",
+      "password": "123456",
+      "id": "WMVguFmI0jY"
+    },
+    {
+      "firstName": "Naresh",
+      "lastName": "Reddy",
+      "userName": "NareshReddy",
+      "password": "123456",
+      "id": "NK5TdeuZD8o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
